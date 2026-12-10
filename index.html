@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hiron Scarabelot — Systems &amp; Local-First AI Engineer</title>
+  <meta name="description" content="Systems &amp; AI Engineer building Rust/wgpu engines, C#/.NET Win32 daemons, local-first MCP servers, and zero-bloat developer tools engineered for 8 GB RAM hardware." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span>scarabelotdev</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#demos" data-i18n="nav_demos">Live Demos</a>
+        <a href="#pillars" data-i18n="nav_pillars">Architecture</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="topbar-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="eyebrow mono" data-i18n="hero_eyebrow">SYSTEMS &amp; AI ENGINEER · FLORIANÓPOLIS, BR · 8 GB RAM DISCIPLINE</div>
+      <h1 class="hero-title" data-i18n="hero_title">
+        Software that runs fast<br />
+        <span class="serif">without the Electron tax.</span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero_lead">
+        I build low-level engines in Rust &amp; wgpu, native C#/.NET Win32 daemons under 20 MB RAM, local-first MCP servers that cut LLM context by 15x–1,500x, and zero-framework interactive web tools.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/scarabelotdev" target="_blank" rel="noopener" data-i18n="cta_github">GitHub Profile ↗</a>
+        <a class="btn btn-ghost" href="#demos" data-i18n="cta_demos">Try Live Demos</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@BarraModoCriativo" target="_blank" rel="noopener">YouTube ↗</a>
+        <a class="btn btn-ghost" href="https://cosma-apes-origin.itch.io/grindalla-origin" target="_blank" rel="noopener">Itch.io ↗</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric">
+          <div class="metric-val mono">&lt; 20 MB</div>
+          <div class="metric-lbl" data-i18n="m1">Target RAM per Resident Daemon</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val mono">~15 ms</div>
+          <div class="metric-lbl" data-i18n="m2">System-Wide NTFS MFT Search via MCP</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val mono">60 FPS</div>
+          <div class="metric-lbl" data-i18n="m3">Rust + wgpu Voxel Core on Intel HD 630</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val mono">Top 3%</div>
+          <div class="metric-lbl" data-i18n="m4">TryHackMe · Security &amp; Low-Level Focus</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demos" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow mono" data-i18n="demos_eyebrow">ONE-CLICK BROWSER EXPERIMENTS</div>
+          <h2 class="section-title" data-i18n="demos_title">Live Demos</h2>
+        </div>
+        <p class="section-note" data-i18n="demos_note">Zero install, zero npm bundle — running straight on GitHub Pages.</p>
+      </div>
+      <div class="demo-grid">
+        <article class="demo-card">
+          <div class="demo-meta mono">WEBGL2 · WEBAUDIO · 9:16 RECORDER</div>
+          <h3>satisfying-physics-studio</h3>
+          <p data-i18n="demo1_desc">Procedural GPU gravity wells &amp; harmonic collision synth with a built-in vertical 9:16 video recorder.</p>
+          <div class="card-links">
+            <a class="link-strong" href="https://scarabelotdev.github.io/satisfying-physics-studio/" target="_blank" rel="noopener" data-i18n="open_demo">Open Live Demo ↗</a>
+            <a class="link-muted" href="https://github.com/scarabelotdev/satisfying-physics-studio" target="_blank" rel="noopener" data-i18n="source_code">Source</a>
+          </div>
+        </article>
+        <article class="demo-card">
+          <div class="demo-meta mono">27 KB SINGLE HTML · ZERO DEPS</div>
+          <h3>fractal-piano</h3>
+          <p data-i18n="demo2_desc">Click anywhere on an interactive Mandelbrot fractal to hear its mathematical orbit played back as polyphonic WebAudio music.</p>
+          <div class="card-links">
+            <a class="link-strong" href="https://scarabelotdev.github.io/fractal-piano/" target="_blank" rel="noopener" data-i18n="open_demo">Open Live Demo ↗</a>
+            <a class="link-muted" href="https://github.com/scarabelotdev/fractal-piano" target="_blank" rel="noopener" data-i18n="source_code">Source</a>
+          </div>
+        </article>
+        <article class="demo-card">
+          <div class="demo-meta mono">UNITY WEBGL · COMMERCIAL INDIE GAME</div>
+          <h3>Grindalla Origin</h3>
+          <p data-i18n="demo3_desc">Isometric ARPG shipped to WebGL via a custom crash-proof 8 GB RAM IL2CPP build pipeline.</p>
+          <div class="card-links">
+            <a class="link-strong" href="https://cosma-apes-origin.itch.io/grindalla-origin" target="_blank" rel="noopener" data-i18n="play_itch">Play on Itch.io ↗</a>
+            <a class="link-muted" href="https://github.com/scarabelotdev/unity-8gb-webgl-pipeline" target="_blank" rel="noopener" data-i18n="build_pipeline">Pipeline Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow mono" data-i18n="work_eyebrow">OPEN-SOURCE CATALOG · MIT LICENSED</div>
+          <h2 class="section-title" data-i18n="work_title">Selected Systems &amp; Tools</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter repositories">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="mcp">MCP &amp; AI</button>
+          <button type="button" class="filter-btn" data-filter="systems">Rust &amp; C#</button>
+          <button type="button" class="filter-btn" data-filter="windows">Windows</button>
+          <button type="button" class="filter-btn" data-filter="creative">Creative &amp; Dev</button>
+        </div>
+      </div>
+
+      <div id="repo-grid" class="repo-grid"></div>
+    </section>
+
+    <section id="pillars" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow mono" data-i18n="pillars_eyebrow">ENGINEERING PRINCIPLES</div>
+          <h2 class="section-title" data-i18n="pillars_title">Four Core Pillars</h2>
+        </div>
+      </div>
+      <div class="pillar-grid">
+        <div class="pillar">
+          <span class="pillar-num mono">01</span>
+          <h3 data-i18n="p1_t">Constrained-Hardware Discipline</h3>
+          <p data-i18n="p1_d">Every daemon, renderer, and pipeline is benchmarked on 8 GB RAM and integrated GPUs. If it needs 600 MB of Electron just to sit idle, it gets rewritten natively.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num mono">02</span>
+          <h3 data-i18n="p2_t">Local-First &amp; Zero Telemetry</h3>
+          <p data-i18n="p2_d">Your voice notes, window logs, clipboard history, and medication schedules belong on your own disk in plain JSON/Markdown — never behind a paywalled cloud database.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num mono">03</span>
+          <h3 data-i18n="p3_t">Deterministic Verification First</h3>
+          <p data-i18n="p3_d">Before spending LLM tokens on review, deterministic CI gates, raw CDP visual probes, and unit tests catch every broken assumption in milliseconds.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num mono">04</span>
+          <h3 data-i18n="p4_t">Craft Without Bloat</h3>
+          <p data-i18n="p4_d">From 18 KB single-file Win32 utilities to 27 KB HTML5 WebAudio instruments and editorial zero-framework web kits — simplicity is treated as a feature.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <div class="contact-box">
+        <div>
+          <div class="eyebrow mono" data-i18n="contact_eyebrow">AVAILABLE FOR SYSTEMS ENGINEERING · AI TOOLING · AUTHORIAL WEB</div>
+          <h2 class="section-title" data-i18n="contact_title">Let's build something fast and honest.</h2>
+          <p class="contact-sub" data-i18n="contact_sub">
+            Open to senior remote roles in Systems / AI Engineering, custom MCP &amp; local-first automation pipelines, and authorial zero-framework websites.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:scarabelotdev@gmail.com">scarabelotdev@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/scarabelotdev" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@BarraModoCriativo" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span class="mono">© 2026 Hiron Scarabelot (scarabelotdev) · MIT Open Source</span>
+    <span class="mono" data-i18n="footer_note">Zero frameworks · Zero trackers · Built to load in &lt; 100 ms</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
