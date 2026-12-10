@@ -1,4 +1,4 @@
-const REPOS = [
+﻿const REPOS = [
   {
     name: "fala-dictate",
     stack: "Python · Win32 · Gemini Flash",
@@ -148,7 +148,7 @@ const REPOS = [
 const I18N = {
   en: {
     nav_work: "Work", nav_demos: "Live Demos", nav_pillars: "Architecture", nav_contact: "Contact",
-    hero_eyebrow: "SYSTEMS & AI ENGINEER · FLORIANÓPOLIS, BR · 8 GB RAM DISCIPLINE",
+    hero_eyebrow: "SYSTEMS & AI ENGINEER · 8 GB RAM DISCIPLINE",
     hero_title: 'Software that runs fast<br /><span class="serif">without the Electron tax.</span>',
     hero_lead: "I build low-level engines in Rust & wgpu, native C#/.NET Win32 daemons under 20 MB RAM, local-first MCP servers that cut LLM context by 15x–1,500x, and zero-framework interactive web tools.",
     cta_github: "GitHub Profile ↗", cta_demos: "Try Live Demos",
@@ -173,7 +173,7 @@ const I18N = {
   },
   pt: {
     nav_work: "Projetos", nav_demos: "Demos ao Vivo", nav_pillars: "Arquitetura", nav_contact: "Contato",
-    hero_eyebrow: "ENGENHEIRO DE SISTEMAS & IA · FLORIANÓPOLIS, BR · DISCIPLINA DE 8 GB RAM",
+    hero_eyebrow: "ENGENHEIRO DE SISTEMAS & IA · DISCIPLINA DE 8 GB RAM",
     hero_title: 'Software que roda rápido<br /><span class="serif">sem o imposto do Electron.</span>',
     hero_lead: "Construo engines de baixo nível em Rust & wgpu, daemons nativos C#/.NET abaixo de 20 MB de RAM, servidores MCP local-first que reduzem contexto de LLMs em 15x–1.500x e ferramentas web sem frameworks.",
     cta_github: "Perfil GitHub ↗", cta_demos: "Testar Demos ao Vivo",
