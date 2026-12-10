@@ -1,74 +1,74 @@
 ﻿const REPOS = [
   {
-    name: "fala-dictate",
-    stack: "Python · Win32 · Gemini Flash",
-    tags: ["windows", "mcp"],
-    metric: "~20 MB RAM · 0% idle CPU",
-    desc: {
-      en: "Global push-to-toggle Windows voice dictation (F8 -> Gemini Flash -> Ctrl+V) in a single Python file with zero Electron.",
-      pt: "Ditado global por voz no Windows (F8 -> Gemini Flash -> Ctrl+V) em 1 arquivo Python sem Electron (~20 MB RAM).",
-      ja: "Electron 不使用・単一 Python ファイルの Windows グローバル音声入力（RAM 約 20 MB・アイドル CPU 0%）。",
-      zh: "单文件 Python Windows 全局语音听写（F8 -> Gemini Flash -> Ctrl+V），仅占约 20 MB 内存。"
-    }
-  },
-  {
-    name: "everything-mft-mcp",
-    stack: "Python · MCP · NTFS MFT",
-    tags: ["mcp", "windows"],
-    metric: "~15 ms full-drive search",
-    desc: {
-      en: "15ms system-wide Windows NTFS file search MCP server over Voidtools Everything IPC — stop burning tokens on recursive scans.",
-      pt: "Busca NTFS em ~15 ms via MCP para Claude, Cursor e Antigravity — pare de queimar tokens com varreduras lentas.",
-      ja: "Voidtools Everything の NTFS MFT を使い Windows 全体を約 15 ms で検索する MCP サーバー。",
-      zh: "基于 NTFS MFT 索引的 15 毫秒全盘文件搜索 MCP 服务器，大幅节省 Agent Token。"
-    }
-  },
-  {
     name: "wgpu-voxel-arpg-core",
     stack: "Rust · wgpu 24 · cpal",
-    tags: ["systems", "creative"],
-    metric: "60 FPS on Intel HD 630",
+    tags: ["systems", "graphics"],
+    metric: "4 crates · 34k LOC",
     desc: {
-      en: "Modular 4-crate Cube World-inspired voxel ARPG engine in pure Rust + wgpu with greedy meshing, vertex AO and LZ4 co-op.",
-      pt: "Engine ARPG voxel modular em Rust puro + wgpu 24 (4 crates) com greedy meshing, vertex AO e rede co-op LZ4.",
-      ja: "純 Rust + wgpu 24 製モジュラー・ボクセル ARPG エンジン。Intel HD 630 で 60 FPS を維持。",
-      zh: "纯 Rust + wgpu 24 模块化体素 ARPG 引擎，4 Crate 解耦架构，Intel HD 630 稳跑 60 FPS。"
-    }
-  },
-  {
-    name: "slashfocus",
-    stack: "Python · Win32 · PWA · MV3",
-    tags: ["windows", "mcp"],
-    metric: "Zero-Credit 3/3 Gate",
-    desc: {
-      en: "Zero-credit dopamine gatekeeper for ADHD devs: Win32 process locker, 24/7 YouTube Shorts MV3 blocker, AI CLI hook & streak PWA.",
-      pt: "Gatekeeper Zero-Crédito para devs TDAH: trava Win32 de processos, bloqueador 24/7 de Shorts, hook para CLI de IA e painel PWA.",
-      ja: "毎日 3 つの実行証明まで娯楽をロックする ADHD 開発者向け Win32 集中ゲートキーパー。",
-      zh: "面向 ADHD 开发者的零信用专注守门员：Win32 进程锁 + 24/7 Shorts 屏蔽 + AI CLI 钩子。"
+      en: "Modular voxel engine in Rust + wgpu 24 with greedy meshing, per-vertex AO, lz4_flex co-op packets, and procedural cpal audio.",
+      pt: "Engine voxel modular em Rust + wgpu 24 com greedy meshing, vertex AO, pacotes co-op em lz4_flex e áudio procedural via cpal.",
+      ja: "Greedy Meshing・頂点 AO・lz4_flex 通信・cpal 合成音声を備えた純 Rust + wgpu 24 ボクセルエンジン。",
+      zh: "纯 Rust + wgpu 24 四 Crate 体素引擎，含贪婪网格合并、顶点 AO、lz4_flex 联机协议与 cpal 合成音频。"
     }
   },
   {
     name: "win-sensory-daemons",
-    stack: "C# · .NET 10 · Win32 · WASAPI",
+    stack: "C# · .NET 10 · WASAPI",
     tags: ["systems", "windows"],
     metric: "4 daemons · 12–18 MB each",
     desc: {
-      en: "Local-first Windows telemetry suite (Seer, Typer, Clipper, Ears) writing 6h JSON/Markdown + Opus audio — zero cloud.",
-      pt: "Suíte nativa C#/.NET de telemetria local (Seer, Typer, Clipper, Ears) em blocos de 6h — alternativa leve ao Windows Recall.",
-      ja: "C#/.NET 10 製ローカル常駐テレメトリ 4 種（12〜18 MB）。Windows Recall の軽量オープンソース代替。",
-      zh: "纯 C#/.NET 10 本地活动遥测套件（Seer/Typer/Clipper/Ears），单进程 <20 MB、零云端。"
+      en: "Four Windows tray daemons (Seer, Typer, Clipper, Ears) writing 6-hour local JSON/Markdown logs and Opus audio chunks.",
+      pt: "Quatro daemons de bandeja no Windows (Seer, Typer, Clipper, Ears) gravando logs JSON/Markdown de 6h e áudio Opus local.",
+      ja: "6 時間単位のローカル JSON/MD と Opus 音声を記録する 4 つの C#/.NET 10 Windows トレイデーモン。",
+      zh: "4 个 C#/.NET 10 Windows 托盘守护进程（Seer/Typer/Clipper/Ears），本地写入 6 小时 JSON/MD 与 Opus 音频。"
     }
   },
   {
-    name: "context-diet-mcp",
-    stack: "Python · MCP · SQLite",
-    tags: ["mcp"],
-    metric: "15x–1,500x smaller context",
+    name: "win-desktop-switcher",
+    stack: "C# · Win32 · COM",
+    tags: ["systems", "windows"],
+    metric: "1 file · ~18 KB exe",
     desc: {
-      en: "Compresses raw desktop telemetry, Chromium history, system vitals, and local knowledge graphs before feeding them to LLM agents.",
-      pt: "Comprime telemetria do PC, histórico do navegador, saúde de RAM e grafos em 15x–1.500x antes de enviar pro LLM via MCP.",
-      ja: "デスクトップログ・履歴・知識グラフを 15〜1,500 倍圧縮して LLM へ届ける MCP サーバー。",
-      zh: "将桌面遥测、浏览器历史与知识图谱压缩 15–1,500 倍再喂给 LLM Agent 的 MCP 服务器。"
+      en: "Single-file Windows 10 virtual desktop switcher using IVirtualDesktopManagerInternal COM, a floating pill bar, and 27 global hotkeys.",
+      pt: "Alternador de áreas de trabalho virtuais do Windows 10 em 1 arquivo C# com barra flutuante e 27 atalhos globais Win32.",
+      ja: "IVirtualDesktopManagerInternal COM を直接叩く単一 C# ファイルの Windows 10 仮想デスクトップ切替ツール。",
+      zh: "单文件 C# Windows 10 虚拟桌面切换器，直接调用 COM 接口，带悬浮条与 27 组全局热键。"
+    }
+  },
+  {
+    name: "satisfying-physics-studio",
+    stack: "WebGL2 · WebAudio",
+    tags: ["graphics"],
+    metric: "Live Demo · 9:16 Recorder",
+    desc: {
+      en: "Browser WebGL2 particle and gravity-well simulator with procedural WebAudio collisions and built-in 9:16 WebM capture.",
+      pt: "Simulador WebGL2 de partículas e poços gravitacionais no navegador com WebAudio procedural e gravação 9:16.",
+      ja: "9:16 録画機能とプロシージャル WebAudio を備えたブラウザ WebGL2 粒子物理シミュレーター。",
+      zh: "浏览器端 WebGL2 粒子与引力模拟，结合 WebAudio 碰撞合成及内置 9:16 录制。"
+    }
+  },
+  {
+    name: "slashfocus",
+    stack: "Python · Win32 · MV3",
+    tags: ["windows"],
+    metric: "User-mode guard · :7742",
+    desc: {
+      en: "User-mode Windows process blocker, YouTube Shorts MV3 extension, AI CLI hook, and local HTTP daily checklist.",
+      pt: "Bloqueador user-mode de processos no Windows, extensão MV3 contra YouTube Shorts, hook para CLI e checklist HTTP local.",
+      ja: "ユーザーモードのプロセス制御、YouTube ショート遮断 MV3 拡張、ローカルチェックリスト（:7742）。",
+      zh: "用户态 Windows 进程拦截器、YouTube Shorts MV3 扩展、AI CLI 钩子与本地 HTTP 打卡面板。"
+    }
+  },
+  {
+    name: "pixel-weapon-forge",
+    stack: "Python · Pillow · unittest",
+    tags: ["graphics"],
+    metric: "64x64 · 38 QA tests",
+    desc: {
+      en: "Procedural 64x64 RPG weapon sprite generator with 38 automated tests verifying binary alpha, 1px outlines, and alignment.",
+      pt: "Gerador procedural de sprites de armas 64x64 com 38 testes automatizados checando alpha binário, contorno 1px e eixo.",
+      ja: "2 値アルファ・1px 輪郭を 38 個のテストで検証する 64x64 RPG 武器スプライト生成器。",
+      zh: "程序化 64x64 RPG 武器精灵生成器，通过 38 项自动化测试校验二值 Alpha 与 1px 轮廓。"
     }
   },
   {
@@ -77,174 +77,158 @@
     tags: ["mcp", "windows"],
     metric: "8 local tools · /undo",
     desc: {
-      en: "Ultra-light terminal AI coding agent for any OpenAI-compatible endpoint (OpenAI, OpenRouter, Ollama, LM Studio) with colored diffs & /undo.",
-      pt: "Agente de código ultraleve no terminal para qualquer API OpenAI-compatível com diffs coloridos, /undo e failover de chaves.",
-      ja: "任意の OpenAI 互換 API に対応する超軽量 CLI コーディングエージェント（カラー diff・即時 /undo）。",
-      zh: "兼容任意 OpenAI 端点的极简终端编程 Agent，内置彩色 Diff、/undo 回滚与多 Key 故障转移。"
+      en: "Terminal coding agent for OpenAI-compatible endpoints (OpenAI, OpenRouter, Ollama, LM Studio) with pre-edit backups and /undo.",
+      pt: "Agente de terminal para endpoints OpenAI-compatíveis (OpenAI, OpenRouter, Ollama, LM Studio) com backups locais e /undo.",
+      ja: "OpenAI 互換 API 向けターミナルコーディングエージェント（編集前自動バックアップ・/undo 対応）。",
+      zh: "兼容 OpenAI 协议（OpenAI/OpenRouter/Ollama/LM Studio）的终端编程代理，支持自动备份与 /undo。"
     }
   },
   {
-    name: "foundry-omega",
-    stack: "Python · Raw CDP · Worktrees",
-    tags: ["mcp", "creative"],
-    metric: "0-token visual gatekeeper",
+    name: "context-diet-mcp",
+    stack: "Python · MCP · SQLite",
+    tags: ["mcp"],
+    metric: "6 modules · pytest",
     desc: {
-      en: "Autonomous multi-target software factory with zero-token static + headless Chromium CDP screenshot gatekeepers built for 8 GB RAM.",
-      pt: "Fábrica autônoma de software com gatekeeper determinístico + screenshots CDP a zero tokens, pensada para 8 GB de RAM.",
-      ja: "0 トークン静的＋生 CDP 実画面ゲートキーパーを備えた 8 GB RAM 対応の自律ソフトウェア工場。",
-      zh: "面向 8 GB 内存机器的自主软件工厂，内置零 Token 静态 + 原生 CDP 视觉门禁。"
+      en: "Modular stdio MCP server summarizing local daemon logs, Chromium SQLite history, RAM/crash stats, and local graph.json files.",
+      pt: "Servidor MCP modular que resume logs dos daemons locais, histórico SQLite do Chromium, RAM/crashes e graph.json.",
+      ja: "ローカルログ・Chromium 履歴・メモリ状況・graph.json を要約して返すモジュラー MCP サーバー。",
+      zh: "模块化 stdio MCP 服务器，将本地日志、Chromium 历史、内存状态与图谱汇总为紧凑 JSON。"
     }
   },
   {
-    name: "dot-cortex",
-    stack: "Python · Win32 RAM Guard",
+    name: "fala-dictate",
+    stack: "Python · Win32 · FFmpeg",
+    tags: ["windows"],
+    metric: "1 file · ~20 MB RAM",
+    desc: {
+      en: "Single-file Windows voice dictation using Win32 RegisterHotKey (F8), 24 kbps FFmpeg Opus capture, Gemini Flash, and SendInput.",
+      pt: "Ditado por voz no Windows em 1 arquivo Python com Win32 RegisterHotKey (F8), Opus 24 kbps via FFmpeg, Gemini Flash e SendInput.",
+      ja: "Win32 RegisterHotKey（F8）と FFmpeg Opus・Gemini Flash を使った単一ファイル Windows 音声入力。",
+      zh: "单文件 Windows 全局语音听写，基于 Win32 RegisterHotKey（F8）、FFmpeg Opus 与 Gemini Flash。"
+    }
+  },
+  {
+    name: "everything-mft-mcp",
+    stack: "Python · MCP · pywin32",
     tags: ["mcp", "windows"],
-    metric: "ok / nope alignment inbox",
+    metric: "~15 ms NTFS MFT IPC",
     desc: {
-      en: "Local-first proactive AI cortex for Windows with ~1ms Win32 RAM guard, daily pulse caps, and a terminal + web review inbox.",
-      pt: "Córtex de IA proativo local para Windows com guarda Win32 de RAM, teto diário e caixa de entrada revisável (ok / nope).",
-      ja: "Win32 メモリ監視と ok/nope 承認受信箱を備えた Windows 向けローカル自律 AI コーテックス。",
-      zh: "带 Win32 内存守卫与 ok/nope 审核收件箱的本地主动式 Windows AI 皮层。"
+      en: "MCP server wrapping Voidtools Everything es.exe with WinSta0\\Default desktop attachment and UTF-8 JSON export.",
+      pt: "Servidor MCP para o es.exe do Voidtools Everything com anexo WinSta0\\Default e exportação JSON em UTF-8.",
+      ja: "WinSta0\\Default アタッチと UTF-8 JSON 出力に対応した Voidtools Everything MCP サーバー。",
+      zh: "封装 Voidtools Everything es.exe 的 MCP 服务器，处理 WinSta0\\Default IPC 与 UTF-8 JSON 输出。"
     }
   },
   {
-    name: "pixel-weapon-forge",
-    stack: "Python · Pillow · 38 Tests",
-    tags: ["creative"],
-    metric: "64x64 · Binary Alpha QA",
+    name: "fractal-piano",
+    stack: "HTML5 · Canvas · WebAudio",
+    tags: ["graphics"],
+    metric: "Live Demo · 27 KB",
     desc: {
-      en: "Procedural 64x64 RPG weapon sprite generator enforcing strict game-ready pixel invariants via 38 automated unit tests.",
-      pt: "Gerador procedural de armas 64x64 em pixel art com alpha binário, contorno 1px e 38 testes unitários automatizados.",
-      ja: "2 値アルファ・1px 輪郭・38 ユニットテストで品質保証する 64x64 ドット絵武器ジェネレーター。",
-      zh: "程序化 64x64 像素武器生成器，通过 38 项自动化测试严控二值 Alpha 与 1px 描边。"
-    }
-  },
-  {
-    name: "agent-forensics-kit",
-    stack: "PowerShell · Python · Hooks",
-    tags: ["mcp", "windows"],
-    metric: "Zero-hallucination recall",
-    desc: {
-      en: "Operational toolkit for multi-agent CLI workflows: forensic transcript recall, peer-agent conflict radar, and instant MCP RAM toggle.",
-      pt: "Kit forense para múltiplos agentes CLI: recall real de transcrições, detector de conflito paralelo e toggle instantâneo de RAM dos MCPs.",
-      ja: "ログ厳密復元・並列エージェント競合検知・MCP メモリ解放を提供する運用キット。",
-      zh: "多 Agent CLI 运维工具箱：真实日志取证恢复、并发冲突检测与一键 MCP 内存释放。"
-    }
-  },
-  {
-    name: "local-mft-brain-graph",
-    stack: "Python · NTFS MFT · Graph",
-    tags: ["mcp", "systems"],
-    metric: "BFS / Shortest Path CLI",
-    desc: {
-      en: "Turn any local workspace or PC into an offline knowledge graph with zero API cost and millisecond BFS/DFS subgraph queries.",
-      pt: "Transforme workspaces locais em grafos de conhecimento offline a custo zero de API com buscas BFS e menor caminho.",
-      ja: "ローカルコードと文書を API コストゼロでオフライン知識グラフ化するツール。",
-      zh: "零 API 成本将本地代码与文档构建为离线知识图谱，支持毫秒级 BFS 与最短路径查询。"
+      en: "Single-file Mandelbrot set explorer that renders complex orbits on Canvas and plays them via polyphonic WebAudio oscillators.",
+      pt: "Explorador de Mandelbrot em 1 arquivo que desenha órbitas complexas no Canvas e toca notas polifônicas via WebAudio.",
+      ja: "マンデルブロ集合の複素軌道を Canvas に描き、WebAudio で演奏する単一 HTML（27 KB）楽器。",
+      zh: "单文件（27 KB）曼德勃罗分形探索器，实时绘制复数轨道并用 WebAudio 振荡器演奏。"
     }
   }
 ];
 
 const I18N = {
   en: {
-    nav_work: "Work", nav_demos: "Live Demos", nav_pillars: "Architecture", nav_contact: "Contact",
-    hero_eyebrow: "SYSTEMS & AI ENGINEER · 8 GB RAM DISCIPLINE",
-    hero_title: 'Software that runs fast<br /><span class="serif">without the Electron tax.</span>',
-    hero_lead: "I build low-level engines in Rust & wgpu, native C#/.NET Win32 daemons under 20 MB RAM, local-first MCP servers that cut LLM context by 15x–1,500x, and zero-framework interactive web tools.",
-    cta_github: "GitHub Profile ↗", cta_demos: "Try Live Demos",
-    m1: "Target RAM per Resident Daemon", m2: "System-Wide NTFS MFT Search via MCP",
-    m3: "Rust + wgpu Voxel Core on Intel HD 630", m4: "TryHackMe · Security & Low-Level Focus",
-    demos_eyebrow: "ONE-CLICK BROWSER EXPERIMENTS", demos_title: "Live Demos",
-    demos_note: "Zero install, zero npm bundle — running straight on GitHub Pages.",
-    demo1_desc: "Procedural GPU gravity wells & harmonic collision synth with a built-in vertical 9:16 video recorder.",
-    demo2_desc: "Click anywhere on an interactive Mandelbrot fractal to hear its mathematical orbit played back as polyphonic WebAudio music.",
-    demo3_desc: "Isometric ARPG shipped to WebGL via a custom crash-proof 8 GB RAM IL2CPP build pipeline.",
-    open_demo: "Open Live Demo ↗", source_code: "Source", play_itch: "Play on Itch.io ↗", build_pipeline: "Pipeline Repo",
-    work_eyebrow: "OPEN-SOURCE CATALOG · MIT LICENSED", work_title: "Selected Systems & Tools",
-    pillars_eyebrow: "ENGINEERING PRINCIPLES", pillars_title: "Four Core Pillars",
-    p1_t: "Constrained-Hardware Discipline", p1_d: "Every daemon, renderer, and pipeline is benchmarked on 8 GB RAM and integrated GPUs. If it needs 600 MB of Electron just to sit idle, it gets rewritten natively.",
-    p2_t: "Local-First & Zero Telemetry", p2_d: "Your voice notes, window logs, clipboard history, and schedules belong on your own disk in plain JSON/Markdown — never behind a paywalled cloud database.",
-    p3_t: "Deterministic Verification First", p3_d: "Before spending LLM tokens on review, deterministic CI gates, raw CDP visual probes, and unit tests catch every broken assumption in milliseconds.",
-    p4_t: "Craft Without Bloat", p4_d: "From 18 KB single-file Win32 utilities to 27 KB HTML5 WebAudio instruments and editorial zero-framework web kits — simplicity is treated as a feature.",
-    contact_eyebrow: "AVAILABLE FOR SYSTEMS ENGINEERING · AI TOOLING · AUTHORIAL WEB",
-    contact_title: "Let's build something fast and honest.",
-    contact_sub: "Open to senior remote roles in Systems / AI Engineering, custom MCP & local-first automation pipelines, and authorial zero-framework websites.",
-    footer_note: "Zero frameworks · Zero trackers · Built to load in < 100 ms"
+    nav_work: "Projects", nav_demos: "Browser Demos", nav_notes: "Notes", nav_contact: "Contact",
+    hero_eyebrow: "RUST · C#/.NET · PYTHON · WIN32 · WGPU",
+    hero_title: 'Systems, native tools,<br /><span class="serif">and local-first software.</span>',
+    hero_lead: "I write Rust + wgpu graphics code, small C#/.NET Win32 utilities, and local Python MCP servers. Everything listed below is open source under MIT and tested on an 8 GB RAM / Intel HD 630 machine.",
+    cta_github: "GitHub Profile ↗", cta_demos: "Browser Demos",
+    m1: "Rust + wgpu 24 voxel engine (4 crates)", m2: "Working set per C#/.NET Win32 daemon",
+    m3: "NTFS MFT lookup via Everything IPC", m4: "Single-file Win32 virtual desktop switcher",
+    demos_eyebrow: "RUN IN BROWSER", demos_title: "Interactive Demos",
+    demos_note: "Static HTML5 / WebGL2 / WebAudio builds hosted on GitHub Pages and Itch.io.",
+    demo1_desc: "WebGL2 particle and gravity-well simulator with procedural WebAudio collisions and a 9:16 video exporter.",
+    demo2_desc: "Single-file Mandelbrot explorer that plots complex orbits on Canvas and quantizes them into WebAudio notes.",
+    demo3_desc: "Isometric action RPG compiled to WebGL via IL2CPP and playable directly in the browser on Itch.io.",
+    open_demo: "Open Demo ↗", source_code: "Source", play_itch: "Play on Itch.io ↗",
+    work_eyebrow: "11 PUBLIC REPOSITORIES · MIT", work_title: "Open-Source Projects",
+    pillars_eyebrow: "HOW I WORK", pillars_title: "Engineering Notes",
+    p1_t: "Small Memory Budgets", p1_d: "Desktop helpers use Win32 APIs, C#/.NET, or plain Python stdlib instead of embedding a browser runtime for a tray icon or hotkey.",
+    p2_t: "Local Files First", p2_d: "Logs, backups, and state live in plain JSON or Markdown on local disk so they can be inspected, backed up, or deleted without an account.",
+    p3_t: "Reproducible Builds & CI", p3_d: "Every public repository runs automated checks on GitHub Actions, and Windows binaries are compiled directly in CI Releases.",
+    p4_t: "Plain Dependencies", p4_d: "Single-file tools stay single-file; web demos avoid bundlers when HTML5 Canvas, WebGL2, and WebAudio are enough.",
+    contact_eyebrow: "CONTACT", contact_title: "Get in touch.",
+    contact_sub: "Available for remote Systems / Software Engineering roles, custom local tooling / MCP integrations, and static web development.",
+    footer_note: "Static HTML/CSS/JS · No analytics"
   },
   pt: {
-    nav_work: "Projetos", nav_demos: "Demos ao Vivo", nav_pillars: "Arquitetura", nav_contact: "Contato",
-    hero_eyebrow: "ENGENHEIRO DE SISTEMAS & IA · DISCIPLINA DE 8 GB RAM",
-    hero_title: 'Software que roda rápido<br /><span class="serif">sem o imposto do Electron.</span>',
-    hero_lead: "Construo engines de baixo nível em Rust & wgpu, daemons nativos C#/.NET abaixo de 20 MB de RAM, servidores MCP local-first que reduzem contexto de LLMs em 15x–1.500x e ferramentas web sem frameworks.",
-    cta_github: "Perfil GitHub ↗", cta_demos: "Testar Demos ao Vivo",
-    m1: "Meta de RAM por Daemon Residente", m2: "Busca NTFS MFT Global via MCP",
-    m3: "Engine Voxel Rust + wgpu na Intel HD 630", m4: "TryHackMe · Foco em Segurança & Baixo Nível",
-    demos_eyebrow: "EXPERIMENTOS 1-CLIQUE NO NAVEGADOR", demos_title: "Demos ao Vivo",
-    demos_note: "Zero instalação, zero bundle npm — rodando direto no GitHub Pages.",
-    demo1_desc: "Poços gravitacionais em GPU e sintetizador harmônico de colisões com gravador vertical 9:16 integrado.",
-    demo2_desc: "Clique em qualquer ponto do fractal de Mandelbrot para ouvir sua órbita matemática virar música WebAudio.",
-    demo3_desc: "ARPG isométrico publicado em WebGL via pipeline próprio à prova de OOM para máquinas de 8 GB RAM.",
-    open_demo: "Abrir Demo ↗", source_code: "Código", play_itch: "Jogar no Itch.io ↗", build_pipeline: "Repo do Pipeline",
-    work_eyebrow: "CATÁLOGO OPEN-SOURCE · LICENÇA MIT", work_title: "Sistemas & Ferramentas Selecionadas",
-    pillars_eyebrow: "PRINCÍPIOS DE ENGENHARIA", pillars_title: "Quatro Pilares",
-    p1_t: "Disciplina em Hardware Restrito", p1_d: "Cada daemon, renderizador e pipeline é testado em 8 GB de RAM e GPU integrada. Se precisa de 600 MB de Electron só pra ficar parado, é reescrito nativo.",
-    p2_t: "Local-First & Zero Telemetria", p2_d: "Seus áudios, logs de foco, clipboard e rotinas pertencem ao seu disco em JSON/Markdown legível — nunca trancados em nuvem paga.",
-    p3_t: "Verificação Determinística Primeiro", p3_d: "Antes de gastar tokens de LLM revisando código, gates determinísticos de CI, sondas CDP e testes unitários pegam erros em milissegundos.",
-    p4_t: "Artesanato Sem Peso", p4_d: "De utilitários Win32 de 18 KB a instrumentos WebAudio de 27 KB e kits editoriais sem frameworks — simplicidade é feature.",
-    contact_eyebrow: "DISPONÍVEL PARA ENGENHARIA DE SISTEMAS · FERRAMENTAS IA · WEB AUTORAL",
-    contact_title: "Vamos construir algo rápido e honesto.",
-    contact_sub: "Aberto a posições remotas em Engenharia de Sistemas / IA, servidores MCP e automações local-first sob medida, e sites editoriais autorais.",
-    footer_note: "Zero frameworks · Zero rastreadores · Carrega em < 100 ms"
+    nav_work: "Projetos", nav_demos: "Demos", nav_notes: "Notas", nav_contact: "Contato",
+    hero_eyebrow: "RUST · C#/.NET · PYTHON · WIN32 · WGPU",
+    hero_title: 'Sistemas, ferramentas nativas<br /><span class="serif">e software local-first.</span>',
+    hero_lead: "Escrevo código gráfico em Rust + wgpu, utilitários C#/.NET para Win32 e servidores MCP locais em Python. Tudo abaixo é open source (MIT) e testado em uma máquina com 8 GB de RAM e Intel HD 630.",
+    cta_github: "Perfil GitHub ↗", cta_demos: "Demos no Navegador",
+    m1: "Engine voxel Rust + wgpu 24 (4 crates)", m2: "Working set por daemon C#/.NET Win32",
+    m3: "Busca NTFS MFT via IPC do Everything", m4: "Alternador de desktops Win32 em 1 arquivo",
+    demos_eyebrow: "RODA NO NAVEGADOR", demos_title: "Demos Interativas",
+    demos_note: "Builds estáticos HTML5 / WebGL2 / WebAudio hospedados no GitHub Pages e Itch.io.",
+    demo1_desc: "Simulador WebGL2 de partículas e gravidade com colisões em WebAudio e gravador 9:16.",
+    demo2_desc: "Explorador de Mandelbrot em 1 arquivo que desenha órbitas no Canvas e toca notas via WebAudio.",
+    demo3_desc: "ARPG isométrico compilado para WebGL via IL2CPP e jogável direto no navegador no Itch.io.",
+    open_demo: "Abrir Demo ↗", source_code: "Código", play_itch: "Jogar no Itch.io ↗",
+    work_eyebrow: "11 REPOSITÓRIOS PÚBLICOS · MIT", work_title: "Projetos Open-Source",
+    pillars_eyebrow: "COMO TRABALHO", pillars_title: "Notas de Engenharia",
+    p1_t: "Uso Baixo de Memória", p1_d: "Utilitários desktop usam Win32, C#/.NET ou Python stdlib em vez de embutir um navegador inteiro pra segurar uma hotkey ou ícone na bandeja.",
+    p2_t: "Arquivos Locais Primeiro", p2_d: "Logs, backups e estado ficam em JSON ou Markdown comum no disco local — fáceis de ler, copiar ou apagar sem conta externa.",
+    p3_t: "Builds Reproduzíveis & CI", p3_d: "Todos os repositórios públicos rodam checagens no GitHub Actions, e binários Windows são compilados diretamente nos Releases de CI.",
+    p4_t: "Dependências Simples", p4_d: "Ferramentas de 1 arquivo continuam com 1 arquivo; demos web evitam bundlers quando Canvas, WebGL2 e WebAudio já resolvem.",
+    contact_eyebrow: "CONTATO", contact_title: "Fale comigo.",
+    contact_sub: "Disponível para vagas remotas em Engenharia de Sistemas / Software, ferramentas locais / MCP sob medida e sites estáticos.",
+    footer_note: "HTML/CSS/JS estático · Sem rastreadores"
   },
   ja: {
-    nav_work: "作品", nav_demos: "ライブデモ", nav_pillars: "設計思想", nav_contact: "連絡先",
-    hero_eyebrow: "システム＆AI エンジニア · 8 GB RAM 規律",
-    hero_title: 'Electron の重荷なしで<br /><span class="serif">高速に動くソフトウェア。</span>',
-    hero_lead: "純 Rust + wgpu エンジン、20 MB 未満の C#/.NET Win32 デーモン、LLM コンテキストを 15〜1,500 倍圧縮するローカル優先 MCP サーバーを開発しています。",
-    cta_github: "GitHub プロフィール ↗", cta_demos: "ライブデモを試す",
-    m1: "常駐デーモンの目標 RAM", m2: "NTFS MFT 全 PC 検索（MCP）",
-    m3: "Intel HD 630 での Rust+wgpu 動作", m4: "TryHackMe · セキュリティ＆低レイヤ",
-    demos_eyebrow: "ワンクリック・ブラウザ実験", demos_title: "ライブデモ",
-    demos_note: "インストール不要・npm 不要で GitHub Pages 上で即動作します。",
-    demo1_desc: "WebGL2 粒子物理と WebAudio 和音合成・9:16 縦動画レコーダー内蔵スタジオ。",
-    demo2_desc: "マンデルブロ集合をクリックして複素軌道を音楽として奏でる 27 KB 単一 HTML 楽器。",
-    demo3_desc: "8 GB RAM 向け独自 IL2CPP パイプラインで WebGL 公開したクォータービュー ARPG。",
-    open_demo: "デモを開く ↗", source_code: "ソース", play_itch: "Itch.io で遊ぶ ↗", build_pipeline: "ビルド基盤",
-    work_eyebrow: "オープンソース · MIT ライセンス", work_title: "主要システム＆ツール",
-    pillars_eyebrow: "設計原則", pillars_title: "4 つの柱",
-    p1_t: "限られたハードウェアでの規律", p1_d: "すべての常駐アプリとエンジンを 8 GB RAM・内蔵 GPU 環境で実測最適化しています。",
-    p2_t: "ローカル優先・ゼロテレメトリ", p2_d: "音声や作業ログはクラウドに送らず、ローカルの平文 JSON/Markdown として完全に所有します。",
-    p3_t: "決定論的検証を最優先", p3_d: "LLM にレビューさせる前に、CI テストと生 CDP 画面検証でバグをミリ秒単位で遮断します。",
-    p4_t: "無駄のないクラフトマンシップ", p4_d: "18 KB の Win32 ツールから 27 KB の WebAudio 楽器まで、簡潔さを機能として設計します。",
-    contact_eyebrow: "システム開発 · AI 基盤 · Web 制作",
-    contact_title: "速くて誠実なものを作りましょう。",
-    contact_sub: "システム／AI エンジニアリングのリモート案件、ローカル優先 MCP 開発、ゼロフレームワーク Web 制作のご相談を受け付けています。",
-    footer_note: "フレームワーク不使用 · トラッカーゼロ · 100 ms 未満で読込"
+    nav_work: "プロジェクト", nav_demos: "デモ", nav_notes: "設計メモ", nav_contact: "連絡先",
+    hero_eyebrow: "RUST · C#/.NET · PYTHON · WIN32 · WGPU",
+    hero_title: 'システム、ネイティブツール、<br /><span class="serif">ローカル優先のソフトウェア。</span>',
+    hero_lead: "Rust + wgpu によるグラフィックス、軽量な C#/.NET Win32 ユーティリティ、ローカル Python MCP サーバーを書いています。すべて MIT ライセンスで、RAM 8 GB・Intel HD 630 環境で検証しています。",
+    cta_github: "GitHub ↗", cta_demos: "ブラウザデモ",
+    m1: "Rust + wgpu 24 ボクセルエンジン（4 クレート）", m2: "C#/.NET Win32 デーモン 1 本あたりの RAM",
+    m3: "Everything IPC 経由の NTFS MFT 検索", m4: "単一ファイル Win32 仮想デスクトップ切替",
+    demos_eyebrow: "ブラウザで実行", demos_title: "インタラクティブデモ",
+    demos_note: "GitHub Pages と Itch.io 上でそのまま動作する静的ビルドです。",
+    demo1_desc: "WebAudio 衝突合成と 9:16 録画を備えた WebGL2 粒子物理シミュレーター。",
+    demo2_desc: "複素軌道を Canvas に描き WebAudio で演奏する単一ファイル（27 KB）マンデルブロ楽器。",
+    demo3_desc: "IL2CPP で WebGL ビルドしたクォータービュー ARPG（Itch.io でプレイ可能）。",
+    open_demo: "デモを開く ↗", source_code: "ソース", play_itch: "Itch.io で遊ぶ ↗",
+    work_eyebrow: "11 公開リポジトリ · MIT", work_title: "オープンソース一覧",
+    pillars_eyebrow: "開発方針", pillars_title: "エンジニアリングメモ",
+    p1_t: "小さなメモリフットプリント", p1_d: "常駐トレイやホットキーのためにブラウザランタイムを抱えず、Win32・C#/.NET・Python 標準ライブラリで実装します。",
+    p2_t: "ローカルファイル優先", p2_d: "ログや状態は平文の JSON / Markdown としてローカルディスクに保存し、アカウント不要で管理できます。",
+    p3_t: "CI と再現可能なビルド", p3_d: "すべての公開リポジトリで GitHub Actions を実行し、Windows バイナリは CI Releases から直接ビルドしています。",
+    p4_t: "簡潔な依存関係", p4_d: "単一ファイルで収まるツールはそのまま保ち、Canvas / WebGL2 / WebAudio で足りるデモにバンドラーを入れません。",
+    contact_eyebrow: "連絡先", contact_title: "お問い合わせ。",
+    contact_sub: "システム／ソフトウェア開発のリモート案件、ローカルツールや MCP 連携、静的 Web 制作のご相談に対応しています。",
+    footer_note: "静的 HTML/CSS/JS · トラッキングなし"
   },
   zh: {
-    nav_work: "项目", nav_demos: "在线演示", nav_pillars: "工程理念", nav_contact: "联系",
-    hero_eyebrow: "系统与 AI 工程师 · 8 GB 内存极限纪律",
-    hero_title: '告别 Electron 税，<br /><span class="serif">打造极速克制的软件。</span>',
-    hero_lead: "专注于纯 Rust + wgpu 引擎、低于 20 MB 内存的 C#/.NET Win32 守护进程、可将 LLM 上下文压缩 15–1,500 倍的本地优先 MCP 服务器，以及零框架交互式 Web 工具。",
-    cta_github: "GitHub 主页 ↗", cta_demos: "体验在线演示",
-    m1: "单常驻守护进程内存目标", m2: "MCP 全盘 NTFS MFT 搜索耗时",
-    m3: "Intel HD 630 核显 Rust 体素帧率", m4: "TryHackMe · 安全与底层工程",
-    demos_eyebrow: "浏览器一键体验", demos_title: "在线演示",
-    demos_note: "零安装、零 npm 打包，直接运行于 GitHub Pages。",
-    demo1_desc: "基于 WebGL2 与 WebAudio 的程序化物理工作室，内置 9:16 竖屏同步录制。",
-    demo2_desc: "仅 27 KB 单文件 HTML 乐器：点击曼德勃罗分形任意位置即可聆听复数轨道音乐。",
-    demo3_desc: "通过自研 8 GB 内存防崩溃 IL2CPP 管线发布至 WebGL 的俯视角 ARPG。",
-    open_demo: "打开在线演示 ↗", source_code: "源码", play_itch: "在 Itch.io 游玩 ↗", build_pipeline: "构建管线",
-    work_eyebrow: "开源作品集 · MIT 协议", work_title: "精选系统与工具",
-    pillars_eyebrow: "工程原则", pillars_title: "四大支柱",
-    p1_t: "受限硬件纪律", p1_d: "每个守护进程与渲染器均在 8 GB 内存与核显上实测。绝不用 600 MB 的 Electron 去跑常驻小工具。",
-    p2_t: "本地优先与零遥测", p2_d: "语音记录、窗口日志与个人数据以明文 JSON/Markdown 留在本地硬盘，绝不锁进云端。",
-    p3_t: "确定性验证优先", p3_d: "在消耗大模型 Token 之前，用确定性 CI、原生 CDP 视觉探针与单元测试在毫秒内拦截故障。",
-    p4_t: "克制而精良的工艺", p4_d: "从 18 KB 单文件 Win32 工具到 27 KB 网页乐器，把简洁当作核心特性。",
-    contact_eyebrow: "开放合作 · 系统工程 · AI 工具链 · 定制网站",
-    contact_title: "一起打造快速而诚实的软件。",
-    contact_sub: "欢迎交流系统/AI 工程远程职位、定制 MCP 与本地优先自动化管线，以及零框架编辑风格网站。",
-    footer_note: "零框架 · 零追踪 · < 100 ms 极速加载"
+    nav_work: "项目", nav_demos: "演示", nav_notes: "工程笔记", nav_contact: "联系",
+    hero_eyebrow: "RUST · C#/.NET · PYTHON · WIN32 · WGPU",
+    hero_title: '系统、原生工具<br /><span class="serif">与本地优先软件。</span>',
+    hero_lead: "主要编写 Rust + wgpu 图形引擎、轻量 C#/.NET Win32 工具与本地 Python MCP 服务器。以下所有项目均采用 MIT 开源协议，并在 8 GB 内存 / Intel HD 630 机器上实测。",
+    cta_github: "GitHub 主页 ↗", cta_demos: "浏览器演示",
+    m1: "Rust + wgpu 24 体素引擎（4 Crate）", m2: "单个 C#/.NET Win32 守护进程内存",
+    m3: "Everything IPC 全盘 NTFS MFT 查询", m4: "单文件 Win32 虚拟桌面切换器体积",
+    demos_eyebrow: "浏览器运行", demos_title: "交互式演示",
+    demos_note: "托管于 GitHub Pages 与 Itch.io 的纯静态 HTML5 / WebGL2 / WebAudio 演示。",
+    demo1_desc: "基于 WebGL2 与 WebAudio 的粒子引力模拟，内置 9:16 竖屏录制。",
+    demo2_desc: "单文件（27 KB）曼德勃罗分形浏览器，在画布上绘出轨道并由 WebAudio 演奏。",
+    demo3_desc: "通过 IL2CPP 编译为 WebGL 的俯视角动作 RPG，可在 Itch.io 直接试玩。",
+    open_demo: "打开演示 ↗", source_code: "源码", play_itch: "在 Itch.io 游玩 ↗",
+    work_eyebrow: "11 个公开仓库 · MIT", work_title: "开源项目",
+    pillars_eyebrow: "工作方式", pillars_title: "工程笔记",
+    p1_t: "小内存占用", p1_d: "桌面常驻工具优先使用 Win32、C#/.NET 或 Python 标准库，不为托盘图标和快捷键嵌套整个浏览器运行时。",
+    p2_t: "本地文件优先", p2_d: "日志、备份与状态直接以明文 JSON/Markdown 存储在本地硬盘，无需账号即可查看、备份或删除。",
+    p3_t: "可复现构建与 CI", p3_d: "所有公开仓库均配置 GitHub Actions 自动检查，Windows 可执行文件直接在 CI Releases 中编译产出。",
+    p4_t: "克制依赖", p4_d: "能用单文件解决的工具就保持单文件；原生 Canvas / WebGL2 / WebAudio 足够时绝不引入复杂打包链路。",
+    contact_eyebrow: "联系", contact_title: "欢迎联系。",
+    contact_sub: "开放系统/软件工程远程职位、定制本地工具与 MCP 集成，以及静态网站开发合作。",
+    footer_note: "纯静态 HTML/CSS/JS · 无统计脚本"
   }
 };
 
